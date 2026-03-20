@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+*{
+    margin : 0;
+    padding : 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+    /* font-family: ; */
+}
+a {
+  text-decoration: none;
+}
+body{
+    background-color: #3868FDDE;
+    
+}
+.picture{
+    position: absolute;
+    right : 30px;
+    font-family: "Nunito Sans", sans-serif;
+    top: 20px;
+    bottom: 0;
+
+}
+.picture img{
+    width: 627px;
+    height: 859px;
+    margin-bottom: -7px;
+}
+.main{
+    display: flex;
+}
+
+.left{
+width:50%;
+background-color:white;
+padding:60px;
+height: 120vh;
+border-top-right-radius:30px;
+border-bottom-right-radius:30px;
+display: flex;
+}
+
+.logo{
+    color:#2948FF;
+    display: flex;
+    font-size: 20px;
+}
+.logo img{
+    width: 32px; 
+    height: 32px;
+    margin-bottom: 15px;
+}
+.container {
+  background:rgb(255, 255, 255);
+  padding: 10px;
+  width : 600px;
+  margin-top: 90px;
+}
+.firstContent{
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+.description{
+    font-size: 16px;
+    margin-bottom: 30px;
+    color: #4F5665;
+}
+.enterInput{
+    font-size: 16px;
+}
+
+.submit{
+    border-radius: 10px;
+    color: rgb(255, 255, 255);
+    width: 100%;
+    padding:12px;
+    background-color: blue;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+.haveAccount{
+    text-align: center;
+    color: #4F5665;
+}
+
+.inputMailPicture{
+  background-image: url('../assets/mail.png'); /* Ganti dengan link gambar Anda */
+  background-position: 10px center; /* Mengatur posisi gambar di kiri */
+  background-repeat: no-repeat;
+  background-size: 20px; /* Mengatur ukuran gambar */
+  padding-left: 40px; /* Memberi ruang agar teks tidak menimpa gambar */
+  width: 100%;
+}
+
+.inputPasswordPicture{
+  background-image: url('../assets/password.png'); /* Ganti dengan link gambar Anda */
+  background-position: 10px center; /* Mengatur posisi gambar di kiri */
+  background-repeat: no-repeat;
+  background-size: 20px; /* Mengatur ukuran gambar */
+  padding-left: 40px; /* Memberi ruang agar teks tidak menimpa gambar */
+  width: 100%;
+}
+
+.pin {
+  display: flex;
+  gap: 15px;
+}
+.pinInput {
+  width: 80px;
+  height: 70px;
+  text-align: center;
+  font-size: 24px;
+  border-radius: 0;
+  border : 0;
+  margin-bottom: 100px;
+}
+
+.pin input{
+    font-size: 50px;
+    border-bottom: 2px solid #E8E8E8;
+
+}
+
+@media (max-width: 768px) {
+
+  /* Layout jadi ke bawah */
+  .main {
+    flex-direction: column;
+  }
+
+  /* Kiri full layar */
+  .left {
+    width: 100%;
+    border-radius: 0;
+    padding: 30px 20px;
+    min-height: auto;
+  }
+
+  /* Container full */
+  .container {
+    width: 100%;
+    margin-top: 40px;
+  }
+
+  /* Sembunyikan gambar kanan */
+  .right {
+    display: none;
+  }
+
+  /* Judul lebih kecil */
+  .firstContent {
+    font-size: 22px;
+  }
+
+  .description {
+    font-size: 14px;
+  }
+
+  /* PIN tetap rapi */
+  .pin {
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .pinInput {
+    width: 45px;
+    height: 55px;
+    font-size: 20px;
+  }
+
+  .pin input {
+    font-size: 24px;
+  }
+
+  /* Button */
+  .submit {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+}
