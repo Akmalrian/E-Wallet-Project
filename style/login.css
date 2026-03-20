@@ -1,0 +1,196 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+*{
+    margin : 0;
+    padding : 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+    /* font-family: ; */
+}
+
+body{
+    background-color: #3868FDDE;
+}
+.picture{
+    position: absolute;
+    right : 30px;
+    font-family: "Nunito Sans", sans-serif;
+    top: 70px;
+}
+.picture img{
+    width: 728px;
+    height: 728px;
+}
+.main{
+    display: flex;
+}
+
+.left{
+width:50%;
+background-color:white;
+padding:60px;
+height: 120vh;
+border-top-right-radius:30px;
+border-bottom-right-radius:30px;
+display: flex;
+}
+
+.logo{
+    color:#2948FF;
+    display: flex;
+    font-size: 20px;
+}
+.logo img{
+    width: 32px; 
+    height: 32px;
+    margin-bottom: 15px;
+}
+.container {
+  background:rgb(255, 255, 255);
+  padding: 10px;
+  width : 600px;
+  margin-top: 70px;
+}
+.firstContent{
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+.description{
+    font-size: 16px;
+    margin-bottom: 15px;
+    color: #4F5665;
+}
+.or {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #999;
+  margin: 20px 0;
+}
+
+.or::before,
+.or::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #ddd;
+}
+.or span {
+  padding: 0 10px;
+  font-size: 14px;
+}
+.enterInput{
+    font-size: 16px;
+}
+.sign{
+    border-radius: 100px;
+    padding: 10px;
+    width: 100%;
+    align-items: center;
+    background-color: white;
+    color: #4F5665;
+    display: flex;
+    justify-content: center;
+    border-color: white;
+}
+.sign img{
+    width: 20px;
+    margin-right: 10px;
+}
+input{
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    border-color: #DEDEDE;
+    font-size: 12px;
+
+}
+.login{
+    border-radius: 10px;
+    color: rgb(255, 255, 255);
+    width: 100%;
+    padding:12px;
+    background-color: blue;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    margin-bottom: 10px;
+    margin-top: 20px;
+}
+.login:hover{
+    cursor: pointer;
+}
+.haveAccount{
+    text-align: center;
+    color: #4F5665;
+}
+
+.inputMailPicture{
+  background-image: url('../assets/mail.png'); /* Ganti dengan link gambar Anda */
+  background-position: 10px center; /* Mengatur posisi gambar di kiri */
+  background-repeat: no-repeat;
+  background-size: 20px; /* Mengatur ukuran gambar */
+  padding-left: 40px; /* Memberi ruang agar teks tidak menimpa gambar */
+  width: 100%;
+}
+
+.inputPasswordPicture{
+  background-image: url('../assets/password.png'); /* Ganti dengan link gambar Anda */
+  background-position: 10px center; /* Mengatur posisi gambar di kiri */
+  background-repeat: no-repeat;
+  background-size: 20px; /* Mengatur ukuran gambar */
+  padding-left: 40px; /* Memberi ruang agar teks tidak menimpa gambar */
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+
+  .main {
+    flex-direction: column;
+  }
+
+  .left {
+    width: 100%;
+    height: auto;
+    border-radius: 0;
+    padding: 30px 20px;
+  }
+
+  .container {
+    width: 100%;
+    margin-top: 30px;
+  }
+
+  .firstContent {
+    font-size: 22px;
+  }
+
+  .description {
+    font-size: 14px;
+  }
+
+
+  input {
+    font-size: 14px;
+  }
+
+  .login {
+    font-size: 14px;
+  }
+
+  .right {
+    display: none;
+  }
+
+  .logo {
+    font-size: 18px;
+    align-items: center;
+  }
+
+  .logo img {
+    width: 28px;
+    height: 28px;
+  }
+
+}
