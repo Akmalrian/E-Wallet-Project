@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style/transferEnterPin.css" />
+    <style></style>
+    <body>
+      <header>
+        <div class="head">
+          <div class="logo">
+            <img src="./assets/MoneyWallet.png" alt="Money Wallet" />
+            <h6>E-Wallet</h6>
+          </div>
+          <div class="profile">
+            <p>Ghaluh Wizard</p>
+            <img src="assets/photo-ghaluh.svg" alt="Galuh Photo Profile" />
+            <img src="assets/down.svg" alt="down arrow" />
+          </div>
+        </div>
+      </header>
+
+      <section>
+
+        <div class="container">
+          <nav>
+            <div class="left">
+              <div class="dashboardNav">
+                <a href="dashboardV1.html"><button>
+                    <img src="assets/dashboard-two (1).svg" alt="icon dashboard"/>Dashboard
+                  </button></a>
+              </div>
+              <div class="dashboard">
+                  <a href="transfer.html"><button><img src="assets/Send2.svg" alt="icon Transaction" />Transfer
+                </button></a>
+              </div>
+              <div class="dashboardNav">
+                <a href="historyTransaction.html"><button>
+                    <img src="assets/history.svg" alt="icon history" />History
+                  </button></a>
+              </div>
+              <div class="dashboardNav">
+                <a href="topUp.html"><button>
+                  <img src="assets/Upload.svg" alt="icon Top Up" />Top Up
+                </button></a>
+              </div>
+              <div class="dashboardNav">
+                <a href="profile.html"><button>
+                  <img src="assets/2 User.svg" alt="icon profile" />Profile
+                </button></a>
+              </div>
+              <div class="dashboardNav">
+                <button>
+                  <img src="assets/Log Out.svg" alt="icon exit" />Keluar
+                </button>
+              </div>
+            </div>
+          </nav>
+
+          <div class="center">
+            <div class="background"></div> 
+            <div class="notif">
+            <div class="notifPin">
+                <p>TRANSFER TO GHALUH 1</p>
+                <img src="assets/line2.svg" alt="line picture">
+                <p class = "firstContent"><b>Enter Your Pin 👋</b></p>
+                <p class = "description">Enter Your Pin For Transaction</p>
+                <div class="pin">
+                    <input type="text" maxlength="1" class="pinInput">
+                    <input type="text" maxlength="1" class="pinInput">
+                    <input type="text" maxlength="1" class="pinInput">
+                    <input type="text" maxlength="1" class="pinInput">
+                    <input type="text" maxlength="1" class="pinInput">
+                    <input type="text" maxlength="1" class="pinInput">
+                </div>
+                <br>
+                <a href="transferSucces.html"><button class="submit">Next</button></a>
+                <br>
+                <p class = "haveAccount">Forgot Your Pin? <a href="">Reset</a>
+            </div>
+            </div>
+            <div class="send">
+            <img src="assets/SendBlue.svg" alt="Icon send"/>
+            <h6>Transfer Money</h6>
+            </div>
+            <div class="transfer">
+              <p class="border">1</p>
+              <p>Find People</p>
+              <img src="assets/VectorDotted.svg" alt="Dotted Line">
+              <p class="border">2</p>
+              <p>Set Nominal</p>
+              <img src="assets/VectorDotted.svg" alt="Dotted Line">
+              <p class="border">3</p>
+              <p>Finish</p>
+              <img src="assets/VectorDotted.svg" alt="Dotted Line">
+            </div>
+            <div class="peopleInformation">
+                <h6>People Information</h6>
+                <div class="information">
+                    <img src="assets/historyPhoto.svg" alt="Ghaluh Photo">
+                    <div class="detail">
+                        <h6>Ghaluh 1</h6>
+                        <p>(239) 555-0108</p>
+                        <img src="assets/verified.svg" alt="icon verified">
+                    </div>
+                    <img src="assets/Star.svg" alt="icon star">
+                </div>
+                <h6>Amount</h6>
+                <p class="amount">Type the amount you want to transfer and then press continue to the next steps.</p>
+                <input class="nominal" type="text" placeholder="Enter Nominal Transfer">
+                <h6>Notes</h6>
+                <p class="amount">You can add some notes for this transfer such as payment coffee or something</p>
+                <textarea placeholder="Enter Some Notes"></textarea>
+                <button>Submit & Transfer</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </body>
+  </head>
+</html>
