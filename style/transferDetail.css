@@ -1,0 +1,349 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+/* 1. Global & Background Improvement */
+body {
+  background-color: #f9fafb; /* Warna latar belakang yang lebih terang & bersih */
+  color: #1f2937;
+}
+a {
+  text-decoration: none;
+}
+header {
+  width: 100%;
+  height: 76px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  height: 70px;
+  display: flex;
+}
+
+.head {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  .logo {
+    margin-left: 50px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    h6 {
+      font-size: 20px;
+      font-family: 'Nunito Sans', sans-serif;
+      color: #2948ff;
+    }
+    img {
+      width: 32px;
+      height: 32px;
+    }
+  }
+  .profile {
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    gap: 20px;
+    margin-right: 50px;
+  }
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 5fr;
+  margin-right: 20px;
+  nav {
+    margin-right: 30px;
+    background-color: #ffffff;
+    height: auto;
+    .left {
+      margin-top: 20px;
+
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      .dashboard button {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: #ffffff;
+        margin-left: 20px;
+        background-color: #2948ff;
+        width: 200px;
+        height: 50px;
+        border-radius: 10px;
+        border-color: #ffffff;
+        border: none;
+        img {
+          margin-left: 10px;
+          width: 24px;
+        }
+      }
+      .dashboardNav button {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: #4f5665;
+        margin-left: 20px;
+        background-color: #ffffff;
+        width: 200px;
+        height: 50px;
+        border-radius: 10px;
+        border: none;
+        img {
+          width: 24px;
+          margin-left: 10px;
+        }
+      }
+      .dashboardNav :hover {
+        background-color: #d3d3d3;
+      }
+    }
+  }
+  .center{
+    .send{
+      display: flex;
+      margin: 30px;
+      margin-left: 0;
+      align-items: center;
+    }
+    .transfer{
+      display: flex;
+      gap: 10px;
+      .border{
+        color: #FFFFFF;
+        width: 24px;
+        height: 24px;
+        background-color: #4F5665;
+        text-align: center;
+        align-content: center;
+        border-radius: 20px;
+        margin-left: 10px;
+      }
+      .border:nth-child(2n){
+        background-color: blue;
+      }
+      p:nth-child(5){
+        color: blue;
+      }
+    }
+    h6{
+      color: #0B132A;
+      font-size: 16px;
+      margin-left: 20px;
+    }
+    .peopleInformation{
+        margin-top: 30px;
+        background-color: #FFFFFF;
+        padding: 20px;
+        margin-bottom: 20px;
+        .information{
+            background-color: #E8E8E84D;
+            margin: 20px;
+            display: grid;
+            grid-template-columns: auto 1fr auto;
+            align-items: center;
+            img:nth-child(1){
+                width: 80px;
+                height: 80px;
+                margin: 20px;
+            }
+            .detail{
+                display: grid;
+                gap: 10px;
+                h6{
+                    margin: 0;
+                }
+                
+            }
+            img{
+                margin-right: 20px;
+            }
+            
+        }
+        h6{
+            font-size: 16px;
+            color: #0B132A;
+            margin-bottom: 10px;
+        }
+        .amount{
+            font-size: 14px;
+            color: #4F5665;
+            margin-left: 20px;
+        }
+        .nominal{
+            width: 97%;
+            height: 62px;
+            margin: 20px;
+            background-image: url('../assets/u_money-bill.svg'); 
+            background-position: 10px center;
+            background-repeat: no-repeat;
+            background-size: 20px; 
+            padding-left: 40px;
+        }
+        textarea{
+            width: 97%;
+            height: 223px;
+            margin: 20px;
+            padding: 10px;
+        }
+        button{
+            height: 45px;
+            width: 97%;
+            background-color: #2948FF;
+            color: #FFFFFF;
+            border-radius: 6px;
+            margin-left: 20px;
+            margin-bottom: 20px;
+        }
+        button:hover{
+          cursor: pointer;
+        }
+    }
+  }
+}
+
+/* ===== RESPONSIVE MOBILE (< 768px) ===== */
+
+@media (max-width: 768px) {
+
+  /* Header */
+  .head {
+    grid-template-columns: 1fr 1fr;
+    padding: 0 16px;
+  }
+
+  .head .logo {
+    margin-left: 0;
+  }
+
+  .head .profile {
+    margin-right: 0;
+    gap: 10px;
+  }
+
+  /* Container: ubah jadi single column */
+  .container {
+    display: flex;
+    flex-direction: column;
+    margin-right: 0;
+  }
+
+  /* ===== NAVBAR: jadi bottom navigation bar ===== */
+  nav {
+    order: 99;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: auto !important; /* override height: 750px */
+    z-index: 100;
+    border-top: 1px solid #e5e7eb;
+    box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.06);
+    margin-right: 0 !important;
+  }
+
+  nav .left {
+    flex-direction: row !important;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 0 !important;
+    gap: 0 !important;
+    padding: 6px 0;
+  }
+
+  nav .left .dashboard button,
+  nav .left .dashboardNav button {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 56px !important;
+    height: 52px !important;
+    margin-left: 0 !important;
+    border-radius: 8px !important;
+    font-size: 10px;
+    gap: 4px;
+  }
+
+  nav .left .dashboard button img,
+  nav .left .dashboardNav button img {
+    margin-left: 0 !important;
+    width: 20px !important;
+    background-color: transparent !important;
+  }
+
+  /* ===== CENTER: full width ===== */
+  .center {
+    order: 1;
+    padding: 0 16px;
+    padding-bottom: 90px; /* ruang untuk bottom navbar */
+  }
+
+  .center .send {
+    margin: 16px 0 0 0 !important;
+  }
+
+  .center .send h6 {
+    margin-left: 10px;
+    font-size: 15px;
+  }
+
+  /* ===== Account Information card ===== */
+  .accountInformation {
+    margin-top: 16px !important;
+    padding: 16px !important;
+    margin-bottom: 16px !important;
+  }
+
+  .accountInformation h6:nth-child(1) {
+    font-size: 16px !important;
+    margin-bottom: 16px !important;
+  }
+
+  .accountInformation h6 {
+    font-size: 14px !important;
+    margin-top: 14px !important;
+    margin-bottom: 8px !important;
+  }
+
+  /* ===== Input fields: full width ===== */
+  .fullName,
+  .numbersPhone,
+  .email {
+    width: 100% !important;
+    height: 46px;
+    font-size: 13px;
+  }
+
+  /* ===== Tombol Submit: full width ===== */
+  .accountInformation button {
+    width: 100% !important;
+    margin-top: 20px !important;
+    margin-bottom: 8px !important;
+    height: 46px;
+    font-size: 14px;
+    cursor: pointer;
+  }
+}
+
+/* ===== EXTRA SMALL (< 400px) ===== */
+@media (max-width: 400px) {
+
+  .fullName,
+  .numbersPhone,
+  .email {
+    font-size: 12px;
+    height: 42px;
+  }
+
+  .accountInformation button {
+    height: 42px;
+    font-size: 13px;
+  }
+}
