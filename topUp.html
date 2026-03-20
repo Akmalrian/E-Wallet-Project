@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style/topUp.css" />
+    <style></style>
+    <body>
+      <header>
+        <div class="head">
+          <div class="logo">
+            <img src="./assets/MoneyWallet.png" alt="Money Wallet" />
+            <h6>E-Wallet</h6>
+          </div>
+          <div class="profile">
+            <p>Ghaluh Wizard</p>
+            <img src="assets/photo-ghaluh.svg" alt="Galuh Photo Profile" />
+            <img src="assets/down.svg" alt="down arrow" />
+          </div>
+        </div>
+      </header>
+
+      <section>
+        <div class="container">
+          <nav>
+            <div class="left">
+              <div class="dashboardNav">
+                <a href="dashboardV1.html"><button>
+                    <img src="assets/dashboard-two (1).svg" alt="icon dashboard"/>Dashboard
+                  </button></a>
+              </div>
+              <div class="dashboardNav">
+                  <a href="transfer.html"><button><img src="assets/Send.svg" alt="icon Transaction" />Transfer
+                </button></a>
+              </div>
+              <div class="dashboardNav">
+                <a href="historyTransaction.html"><button>
+                    <img src="assets/history.svg" alt="icon history" />History
+                  </button></a>
+              </div>
+              <div class="dashboard">
+                <a href="topUp.html"><button>
+                  <img src="assets/Upload.svg" alt="icon Top Up" />Top Up
+                </button></a>
+              </div>
+              <div class="dashboardNav">
+                <a href="profile.html"><button>
+                  <img src="assets/2 User.svg" alt="icon profile" />Profile
+                </button></a>
+              </div>
+              <div class="dashboardNav">
+                <a href="login.html"><button><img src="assets/Log Out.svg" alt="icon exit">Keluar</button></a>
+              </div>
+            </div>
+          </nav>
+
+          <div class="center">
+            <div class="send">
+            <img src="assets/UploadBlue.svg" alt="Icon send"/>
+            <h6>Top Up Account</h6>
+            </div>
+            <div class="accountInformation">
+                <h6>Account Information</h6>
+                <div class="information">
+                    <img src="assets/Profile.svg" alt="Ghaluh Photo">
+                    <div class="detail">
+                        <h6>Ghaluh 1</h6>
+                        <p>(239) 555-0108</p>
+                        <img src="assets/verified.svg" alt="icon verified">
+                    </div>
+                </div>
+                <h6>Amount</h6>
+                <p class="amount">Type the amount you want to transfer to your e-wallet account</p>
+                <input class="nominal" type="text" placeholder="Enter Nominal Transfer">
+                <h6>Payment Method</h6>
+                <p class="amount">Choose your payment method for top up account</p>
+                <div class="paymentMethod">
+                    <label for="bri">
+                        <input type="radio" id="bri" name ="bank"/>
+                        <img src="assets/Bank BRI (Bank Rakyat Indonesia).svg" alt="icon BRI"><p>Bank Rakyat Indonesia</p>
+                    </label>
+                    
+                    <label for="dana">
+                        <input type="radio" id="dana"name ="bank"/>
+                        <p><img src="assets/Logo DANA.svg" alt="icon Dana">Dana</p>
+                    </label>
+                    
+                    <label for="bca">
+                        <input type="radio" id="bca"name ="bank"/>
+                        <p><img src="assets/BCA.svg" alt="icon BCA">Bank Central Asia</p>
+                    </label>
+                    
+                    <label for="gopay">
+                        <input type="radio" id="gopay"name ="bank"/>
+                        <p><img src="assets/Gopay.svg" alt="icon gopay">Gopay</p>
+                    </label>
+                    
+                    <label for="ovo">
+                        <input type="radio" id="ovo"name ="bank"/>
+                        <p><img src="assets/Ovo.svg" alt="icon Ovo">Ovo</p>
+                    </label>
+                </div>
+            </div>
+          </div>
+
+          <div class="right">
+            <h6>Payment</h6>
+            <div class="order">
+                <p>Order</p>
+                <b>Idr.40.000</b>
+            </div>
+            <div class="order">
+                <p>Delivery</p>
+                <b>Idr.0</b>
+            </div>
+            <div class="order">
+                <p>Tax</p>
+                <b>Idr.4000</b>
+            </div>
+            <img src="assets/line2.svg" alt="">
+            <div class="order">
+                <p>Sub Total</p>
+                <b>Idr.44.000</b>
+            </div>
+            <button>Submit</button>
+            <p>*Get Discount if you pay with Bank Central Asia</p>
+        </div>
+        </div>
+      </section>
+    </body>
+  </head>
+</html>
