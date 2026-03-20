@@ -189,9 +189,6 @@ display: flex;
         color: #ffffff;
     }
 }
-.detailsImage img{
-    
-}
 .details{
     display: flex;
     gap: 20px;
